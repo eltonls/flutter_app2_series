@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../widgets/custom_drawer.dart';
+
 class BaseScreen extends StatelessWidget {
   const BaseScreen({super.key, required this.child});
 
@@ -14,6 +16,7 @@ class BaseScreen extends StatelessWidget {
           children: [const Text('Eu Amo Séries 🎬')],
         ),
       ),
+      drawer: CustomDrawer(),
       body: child,
     );
   }
